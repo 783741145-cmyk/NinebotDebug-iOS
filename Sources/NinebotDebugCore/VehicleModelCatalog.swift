@@ -33,7 +33,7 @@ public enum VehicleModelCatalog {
         Entry(code: "0KDK", name: "F2z110 MAX"),
         Entry(code: "0MDA", name: "Cz90"),
         Entry(code: "26DA", name: "Fz1 60"),
-        Entry(code: "36DC", name: "Fz3 30"),
+        Entry(code: "36DC", name: "FZ330"),
         Entry(code: "36DB", name: "Fz3 110"),
         Entry(code: "3QDB", name: "Fz5 110"),
         Entry(code: "4LDA", name: "Mz3 30"),

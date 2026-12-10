@@ -121,6 +121,7 @@ final class VehicleHandshakeModel: ObservableObject {
     }
 
     var firmwareProfileLabel: String { FirmwareLibrary.operationProfileLabel(selectedFirmware) }
+    var speedRowLabel: String { FirmwareLibrary.speedRowLabel(for: selectedFirmware) }
     var hasTFT: Bool { FirmwareLibrary.hasTftFirmware(selectedFirmware) }
     var hasVoltageVariants: Bool { FirmwareLibrary.isMzMixProfile(selectedFirmware) }
     var isThirdPartySpeed: Bool { FirmwareLibrary.isThirdPartySpeedProfile(selectedFirmware) }

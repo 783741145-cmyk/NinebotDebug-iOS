@@ -228,7 +228,7 @@ struct VehicleHandshakeView: View {
     // MARK: - Firmware profile
 
     private var firmwarePanel: some View {
-        Panel(title: "固件型号", subtitle: "0WDA / 4LDA / 2PDE / 1RDA 连接后自动切换") {
+        Panel(title: "固件型号", subtitle: "0WDA / 4LDA / 2PDE / 1RDA / 0MDA / 36DC / 0KDK 连接后自动切换") {
             Menu {
                 ForEach(FirmwareLibrary.profiles, id: \.self) { profile in
                     Button {
@@ -291,8 +291,8 @@ struct VehicleHandshakeView: View {
                 writeRow(.stock, icon: "arrow.counterclockwise", title: "DIS · 原厂基线",
                          detail: "\(model.firmwareProfileLabel) · 恢复出厂显示")
                 Divider().overlay(Theme.hairline)
-                writeRow(.speed, icon: "speedometer", title: "DIS · 速度解锁",
-                         detail: "只解除速度显示上限 · \(model.selectedFirmware)",
+                writeRow(.speed, icon: "speedometer", title: "DIS · \(model.speedRowLabel)",
+                         detail: "写入 \(model.selectedFirmware) 的第二档固件",
                          destructive: true, note: model.speedThirdPartyNote)
                 if model.hasVoltageVariants {
                     Divider().overlay(Theme.hairline)
